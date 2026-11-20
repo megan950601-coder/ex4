@@ -1,8 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root{
-    --swiper-theme-color:rgba(87, 117, 144, 1);
-    --main-color: rgba(87, 117, 144, 1);
+    --swiper-theme-color:rgba(87, 144, 95, 1);
+    --main-color: rgba(87, 144, 95, 1);
+    
 }
 
 body{
@@ -21,12 +22,12 @@ body{
 
 a{
     text-decoration: none;
-    color: rgba(87, 117, 144, 1);
+    color: rgb(87, 144, 95);
     display: inline-block;
 }
 
 a:hover{
-    color: rgba(87, 117, 144, 1);
+    color: rgb(87, 144, 95);
 }
 
 /*header*/
@@ -69,7 +70,7 @@ nav a{
 
 nav a:hover{
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 10px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 10px rgb(134, 144, 87);
 }
 
 /*hero*/
@@ -94,7 +95,7 @@ nav a:hover{
 
     font-size: 150px;
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 20px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 20px rgba(87, 144, 95, 1);
 }
 
 /*swiper*/
@@ -106,7 +107,7 @@ nav a:hover{
 .swiper-slide{
     text-align: center;
     font-size: 18px;
-    background: #444;
+    background: #75d6f1;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -127,7 +128,7 @@ nav a:hover{
 
     font-size: 150px;
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 20px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 20px rgba(87, 144, 95, 1);
 }
 
 .swiper-pagination-bullet{
@@ -147,7 +148,7 @@ section{
 
 section h1{
     flex:0 0 100%;
-    color:rgba(87, 117, 144, 1);
+    color:rgba(87, 144, 95, 1);
     text-align: center;
 }
 
@@ -158,7 +159,7 @@ article{
     min-height: 450px;
     overflow: hidden;
 
-    border:solid 2px rgba(87, 117, 144, 1);
+    border:solid 2px rgba(87, 144, 95, 1);
     border-radius: 20px 0 0 20px;
 }
 
@@ -182,7 +183,7 @@ article{
 	flex:1;
 	padding: 4%;
 	box-sizing:border-box;
-	color:rgba(87, 117, 144, 1);
+	color:rgba(87, 144, 95, 1);
 	text-align:left;
     line-height: 2rem;
 }
@@ -207,20 +208,20 @@ aside .list{
     justify-content: center;
     align-items: center;
 
-    border-top:solid 2px rgba(87, 117, 144, 1);
-    border-right:solid 2px rgba(87, 117, 144, 1);
-    border-bottom:solid 2px rgba(87, 117, 144, 1);
+    border-top:solid 2px rgba(87, 144, 95, 1);
+    border-right:solid 2px rgba(87, 144, 95, 1);
+    border-bottom:solid 2px rgba(87, 144, 95, 1);
     border-radius: 0 20px 20px 0;
 }
 
 .list:hover{
-	background:rgba(87, 117, 144, 1);
+	background:rgba(87, 144, 95, 1);
 	color:rgba(255, 255, 255, 1);
 	cursor:pointer;
 }
 
 .ch_bg{
-	background:rgba(87, 117, 144, 1);
+	background:rgba(87, 144, 95, 1);
 	color:rgba(255, 255, 255, 1);
 }
 
@@ -239,13 +240,13 @@ aside .list{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:rgba(87, 117, 144, 1);
+    background:rgba(87, 144, 95, 1);
     color:rgba(255, 255, 255, 1);
 }
 
 .totopbt a:hover{
     background:rgba(252, 243, 0, 1);
-    color:rgba(87, 117, 144, 1);
+    color:rgba(87, 144, 95, 1);
 }
 
 /*footer*/
@@ -310,7 +311,9 @@ nav a{
 }
 
 .swiper-slide h1{
-    font-size: 80px;
+    top:40%;
+    font-size: 65px;
+    line-height: 1.35;
 }
 
 /*section*/
@@ -328,10 +331,10 @@ aside{
 }
 
 aside .list{
-    border-top:solid 2px rgba(87, 117, 144, 1);
-    border-right:solid 2px rgba(87, 117, 144, 1);
-    border-bottom:solid 0px rgba(87, 117, 144, 1);
-    border-left:solid 2px rgba(87, 117, 144, 1);
+    border-top:solid 2px rgba(87, 144, 95, 1);
+    border-right:solid 2px rgba(87, 144, 95, 1);
+    border-bottom:solid 0px rgba(87, 144, 95, 1);
+    border-left:solid 2px rgba(87, 144, 95, 1);
     border-radius: 10px 10px 0 0;
 }
 
